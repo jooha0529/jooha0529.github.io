@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+        content="Jooha의 소프트웨어 학습과 프로젝트를 소개하는 개인 홈페이지입니다.">
+  <title>Jooha | Personal Homepage</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f4f6fa;
+      color: #243247;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: #174ea6;
+      text-underline-offset: 3px;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #b45309;
+      outline-offset: 4px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 16px;
+      padding: 10px;
+      background: white;
+    }
+
+    .skip-link:focus {
+      top: 12px;
+    }
+
+    .container {
+      width: min(900px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 48px 0 28px;
+      color: white;
+      background: #203a60;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 6vw, 3rem);
+    }
+
+    header p {
+      margin: 10px 0 24px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+    }
+
+    nav a {
+      color: white;
+      font-weight: 600;
+    }
+
+    main {
+      padding: 28px 0;
+    }
+
+    section {
+      margin-bottom: 22px;
+      padding: 28px;
+      background: white;
+      border: 1px solid #dce3ed;
+      border-radius: 12px;
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      color: #203a60;
+    }
+
+    h3 {
+      margin-bottom: 8px;
+    }
+
+    article + article {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid #dce3ed;
+    }
+
+    footer {
+      padding: 12px 0 32px;
+      text-align: center;
+      color: #526176;
+    }
+
+    @media (max-width: 600px) {
+      section {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">본문으로 바로가기</a>
+
+  <header>
+    <div class="container">
+      <h1>Jooha</h1>
+      <p>소프트웨어를 배우고, 직접 구현하며 기록합니다.</p>
+
+      <nav aria-label="주요 메뉴">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p>
+        안녕하세요. 소프트웨어를 공부하고 있는 Jooha입니다.
+        시스템이 동작하는 원리를 이해하고,
+        배운 내용을 코드로 구현하는 데 관심이 있습니다.
+      </p>
+      <p>
+        시스템·임베디드 분야와 데이터·인공지능 분야를
+        프로젝트를 통해 더 알아가고 있습니다.
+      </p>
+    </section>
+
+    <section id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <p>소프트웨어 전공 과정을 공부하고 있습니다.</p>
+      <ul>
+        <li>컴퓨터구조와 운영체제</li>
+        <li>알고리즘과 프로그래밍 언어</li>
+        <li>데이터베이스와 컴퓨터 네트워크</li>
+        <li>오픈소스 소프트웨어와 협업</li>
+      </ul>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+
+      <article>
+        <h3>16-bit Verilog CPU</h3>
+        <p>
+          Verilog로 프로세서의 동작을 구현하고,
+          시뮬레이션을 통해 설계를 확인한 수업 프로젝트입니다.
+        </p>
+        <p><strong>담당:</strong> cpu.v 구현 및 동작 확인</p>
+      </article>
+
+      <article>
+        <h3>PostgreSQL Query Optimizer</h3>
+        <p>
+          순차 스캔 비용을 변경했을 때
+          쿼리 실행 계획이 어떻게 달라지는지 살펴본 프로젝트입니다.
+        </p>
+        <p><strong>담당:</strong> 비용 계산 수정 및 실행 계획 비교</p>
+      </article>
+
+      <article>
+        <h3>B2C Compiler</h3>
+        <p>
+          타입 추론과 스코프 처리 등
+          컴파일러의 의미 분석 과정을 구현한 프로젝트입니다.
+        </p>
+        <p><strong>담당:</strong> 타입 분석과 함수 관련 검사 구현</p>
+      </article>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p>GitHub에서 프로젝트와 학습 기록을 확인할 수 있습니다.</p>
+      <p>
+        <a href="https://github.com/jooha0529">
+          GitHub: jooha0529
+        </a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>© 2026 Jooha</p>
+  </footer>
+</body>
+</html>
